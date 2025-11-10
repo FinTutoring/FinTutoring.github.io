@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florian Campuzan, CFA - Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Open Sans', Arial, sans-serif;
+        font-size: 11px;
+        line-height: 1.4;
+        color: #000;
+        background: white;
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 auto;
+        padding: 20mm 25mm;
+        position: relative;
+      }
+
+      @media print {
+        body {
+          width: 210mm;
+          height: 297mm;
+          margin: 0;
+          padding: 20mm 25mm;
+        }
+
+        img {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+          page-break-inside: avoid;
+        }
+      }
+
+      .header {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        page-break-inside: avoid;
+      }
+
+      .header-left {
+        flex: 1;
+      }
+
+      .name {
+        font-size: 28px;
+        font-weight: 700;
+        color: #000000;
+        margin-bottom: 5px;
+      }
+
+      .title {
+        font-size: 16px;
+        font-weight: 600;
+        color: #000;
+        margin-bottom: 15px;
+      }
+
+      .contact-info {
+        font-size: 11px;
+        line-height: 1.5;
+      }
+
+      .photo {
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-left: 20px;
+        display: block;
+        border: 3px solid #c62828;
+        background-color: #f5f5f5;
+        flex-shrink: 0;
+      }
+
+      @media screen {
+        .photo {
+          content: url('https://i.imgur.com/xqqvCEk.jpeg');
+        }
+      }
+
+      @media print {
+        * {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+          color-adjust: exact !important;
+        }
+
+        .photo {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+          color-adjust: exact !important;
+          display: block !important;
+          visibility: visible !important;
+          opacity: 1 !important;
+          content: url('https://i.imgur.com/xqqvCEk.jpeg');
+          page-break-inside: avoid;
+        }
+
+        .header {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+          page-break-inside: avoid !important;
+        }
+
+        img {
+          display: block !important;
+          visibility: visible !important;
+          opacity: 1 !important;
+        }
+      }
+
+      .section {
+        margin-bottom: 20px;
+        margin-top: 20px;
+        page-break-inside: avoid;
+      }
+
+      .section:first-of-type {
+        margin-top: 0;
+      }
+
+      @media print {
+        .section {
+          margin-top: 20px !important;
+          margin-bottom: 20px !important;
+        }
+
+        .section:first-of-type {
+          margin-top: 0 !important;
+        }
+      }
+
+      .section-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: #c62828;
+        margin-bottom: 10px;
+        border-bottom: 2px solid #c62828;
+        padding-bottom: 2px;
+      }
+
+      .job-entry {
+        margin-bottom: 15px;
+        page-break-inside: avoid;
+      }
+
+      .job-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 5px;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .company-badge {
+        background: #c62828;
+        color: white;
+        padding: 4px 12px;
+        border-radius: 4px;
+        font-weight: 600;
+        font-size: 10px;
+        margin-right: 8px;
+      }
+
+      .job-title {
+        font-weight: 700;
+        color: #000;
+        font-size: 12px;
+      }
+
+      .job-period {
+        font-style: italic;
+        color: #555;
+        font-size: 11px;
+        margin-left: auto;
+      }
+
+      .job-location {
+        font-style: italic;
+        color: #666;
+        font-size: 10px;
+        margin-bottom: 5px;
+      }
+
+      .job-description {
+        margin-bottom: 5px;
+        font-size: 11px;
+      }
+
+      .job-bullets {
+        margin-left: 15px;
+      }
+
+      .job-bullets li {
+        margin-bottom: 3px;
+        font-size: 10px;
+      }
+
+      .education-entry {
+        margin-bottom: 10px;
+        page-break-inside: avoid;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .education-badge {
+        background: #c62828;
+        color: white;
+        padding: 3px 10px;
+        border-radius: 4px;
+        font-weight: 600;
+        font-size: 9px;
+        white-space: nowrap;
+      }
+
+      .education-text {
+        font-size: 11px;
+      }
+
+      .languages-grid {
+        display: flex;
+        gap: 20px;
+      }
+
+      .language-item {
+        font-size: 11px;
+      }
+
+      .interests-list {
+        margin-left: 15px;
+      }
+
+      .interests-list li {
+        margin-bottom: 3px;
+        font-size: 11px;
+      }
+
+      .summary-text {
+        font-size: 11px;
+        line-height: 1.5;
+        text-align: justify;
+      }
+    </style>
+  </head>
+  <body style="">
+    <div class="header">
+      <div class="header-left">
+        <h1 class="name">Florian CAMPUZAN, CFA</h1>
+        <div class="title">Independent Finance Consultant and Trainer</div>
+        <div class="contact-info">
+          <div>Paris, France | +33 6 80 31 93 32 | <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b3d5d0d2dec3c6c9d2ddf3d5daddd2ddd0d69ec7c6c7dcc1daddd49dd5c1">[email&#160;protected]</a></div>
+          <div>www.finance-tutoring.fr | linkedin.com/in/florian-campuzan | @Bootstrapper78</div>
+        </div>
+      </div>
+      <img src="https://i.imgur.com/xqqvCEk.jpeg" alt="Florian Campuzan" class="photo" crossorigin="anonymous" data-height-listener-added="true">
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Professional Summary</h2>
+      <p class="summary-text">
+        Independent Finance Consultant and Trainer based in Paris and working internationally. CFA Charterholder with
+        over 20 years of experience in financial markets, corporate finance, and quantitative methods. Provides training
+        and advisory services to major financial institutions across Europe, and prepares candidates for all three
+        levels of the CFA Program. Leads Final Review sessions for all CFA topics at TOP FINANCE, the French market
+        leader in CFA preparation. Passionate about making complex financial concepts simple, practical, and actionable.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Professional Experience</h2>
+
+      <div class="job-entry">
+        <div class="job-header">
+          <span class="company-badge">Finance Tutoring</span>
+          <span class="job-title">Independent Finance Consultant and Trainer</span>
+          <span class="job-period">2010–Present</span>
+        </div>
+        <div class="job-location">Paris &amp; International</div>
+        <div class="job-description">
+          Key areas: financial markets, portfolio management, behavioral finance, private debt, derivatives valuation,
+          CFA &amp; AMF preparation.
+        </div>
+        <div class="job-description"><strong>Selected assignments:</strong></div>
+        <ul class="job-bullets">
+          <li>Advisory for a $1B Eurobond issuance by a sovereign wealth fund</li>
+          <li>Behavioral finance and private debt training for La Française (CIC Group)</li>
+          <li>Diversification strategies in life insurance contracts for AXA</li>
+          <li>Quantitative finance course in Portugal for BNP Paribas counterparty risk desk</li>
+          <li>Credit derivatives programs for Société Générale</li>
+          <li>Market fundamentals training for Banque de France</li>
+          <li>English-language instruction for CFA Levels I, II, and III candidates</li>
+        </ul>
+      </div>
+
+      <div class="job-entry">
+        <div class="job-header">
+          <span class="company-badge">TOP FINANCE</span>
+          <span class="job-title">CFA Instructor</span>
+          <span class="job-period">Ongoing Collaboration</span>
+        </div>
+        <ul class="job-bullets">
+          <li>Conducts CFA preparation courses for Levels I, II, and III</li>
+          <li>
+            Leads Final Review sessions covering all major topics: derivatives, portfolio management, economics,
+            alternative investments, and corporate issuers
+          </li>
+          <li>Provides strategic exam guidance and integrative topic reviews</li>
+        </ul>
+      </div>
+
+      <div class="job-entry">
+        <div class="job-header">
+          <span class="company-badge">Independent Trader</span>
+          <span class="job-title">Systematic Trading</span>
+          <span class="job-period">2007–Present</span>
+        </div>
+        <div class="job-description">
+          Systematic breakout and trend-following trading on U.S. equities and futures, focusing on robustness and risk
+          management.
+        </div>
+      </div>
+
+      <div class="job-entry">
+        <div class="job-header">
+          <span class="company-badge">Convictions Asset Management</span>
+          <span class="job-title">Proprietary Equity Trader</span>
+          <span class="job-period">2005–2007</span>
+        </div>
+        <div class="job-description">Trend-following and fundamental analysis on French and U.S. growth stocks.</div>
+      </div>
+
+      <div class="job-entry">
+        <div class="job-header">
+          <span class="company-badge">Natixis Group</span>
+          <span class="job-title">Venture Capital Investment Manager</span>
+          <span class="job-period">1999–2004</span>
+        </div>
+        <div class="job-location">Sopromec Capital Risk</div>
+        <div class="job-description">
+          Investment analysis, due diligence, and portfolio valuation for private equity deals (€0.5–1.5M).
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="education-entry">
+        <span class="education-badge">CFA Institute</span>
+        <span class="education-text">CFA Charterholder</span>
+      </div>
+      <div class="education-entry">
+        <span class="education-badge">AMF</span>
+        <span class="education-text">AMF Certification, French Financial Markets Authority</span>
+      </div>
+      <div class="education-entry">
+        <span class="education-badge">Sciences Po Paris</span>
+        <span class="education-text">Major in Economics and Finance</span>
+      </div>
+      <div class="education-entry">
+        <span class="education-badge">Paris X University</span>
+        <span class="education-text">BA in Economics and Finance</span>
+      </div>
+      <div class="education-entry">
+        <span class="education-badge">Franco-British Chamber</span>
+        <span class="education-text">Diploma in Business English</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Languages</h2>
+      <div class="languages-grid">
+        <div class="language-item"><strong>French</strong> – Native</div>
+        <div class="language-item"><strong>English</strong> – Fluent (delivers training in English)</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Interests</h2>
+      <ul class="interests-list">
+        <li>Active trading on U.S. equities and futures</li>
+        <li>Stochastic calculus and trading system design</li>
+        <li>Running, literature, and Latin studies</li>
+        <li>Organizing webinars in quantitative finance</li>
+      </ul>
+    </div>
+  
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
